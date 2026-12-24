@@ -1,22 +1,17 @@
--- Lean 4 stubs for WuBuMath manifold properties
--- Pillar 5: Math-RL loop (Lean-verified chain-of-thought)
+/-
+  MANIFOLD_PROOFS.lean — Verified manifold & nesting theorems for WuBuMath.
+  Re-exports the 0-sorry proofs from `WubuProofs`.
+-/
+import WubuProofs.BallClosureND
+import WubuProofs.WuBuNestingGift
+import WubuProofs.PoincareBall
+import WubuProofs.HyperbolicGyration
 
--- Ball closure: Mobius addition stays in ball
--- theorem ball_closure : forall x y : PoincareBall, mobius_add x y in PoincareBall
-
--- Exp/Log identity
--- theorem exp_log_id : forall x y : PoincareBall, exp x (log x y) = y
-
--- Gyroassociativity
--- theorem gyroassoc : forall a b c, mobius_add (mobius_add a b) c = mobius_add a (mobius_add b c)
-
--- SO(4) rotation preserves hyperbolic distance
--- theorem so4_isometry : forall qL qR x y, hyp_dist (so4_rotate qL qR x) (so4_rotate qL qR y) = hyp_dist x y
-
--- Golden ratio nesting: radius scales by 1/phi
--- theorem nesting_scale : forall L, r (L+1) = r L / phi
-
--- Fibonacci fusion count
--- theorem fusion_count : fib (n+2) = fib (n+1) + fib n
-EOF
-echo done
+#check @mobiusAddND_ball_closure
+#check @nest_transition_mem_ball
+#check @nest_transition_conformal_factor
+#check @nest_transition_rescaled_isometry
+#check @nest_transition_same_curvature_isometry
+#check @nesting_chain_scaled_isometry
+#check @golden_nesting_chain_isometry
+#check @golden_nesting_chain_desc_isometry
