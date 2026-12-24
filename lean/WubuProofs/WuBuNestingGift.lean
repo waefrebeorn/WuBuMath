@@ -83,8 +83,3 @@ theorem golden_nesting_chain_desc (D K : ℕ) : NestingChain (golden_level_desc 
     rw [phi_curvature_mul_scale_sq i, phi_curvature_mul_scale_sq (i + 1)]
 
 
-#print axioms nested_balls_nd
-#print axioms phi_scale_pos
-#print axioms phi_curvature_mul_scale_sq
-#print axioms golden_nesting_chain
-#print axioms golden_nesting_chain_desc
